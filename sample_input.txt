@@ -1,0 +1,14 @@
+John Mwangi
++254 701 234 567
+P.O Box 1234, Nyeri
+jmwangi@email.com
+3
+Arduino Uno Board
+5
+2500
+Servo Motor SG90
+10
+850
+Ultrasonic Sensor
+8
+650

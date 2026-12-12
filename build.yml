@@ -1,0 +1,20 @@
+name: Build and run invoice demo
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Compile
+        run: gcc -Wall -Wextra -o invoice invoice.c
+
+      - name: Run with sample input
+        run: ./invoice < sample_input.txt
